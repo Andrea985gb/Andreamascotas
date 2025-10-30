@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pets Love - Carrito de Compras</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <h1 class="logo-text">I ❤️ Pets | Pets Love</h1>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="info-mascotas.html">Info Mascotas </a>
+            <a href="carrito.html">Carrito</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="cart-page container">
+        <h1>Tu Carrito de Compras</h1>
+        
+        <div id="cart-items-list" class="cart-list">
+            <p>Cargando carrito...</p>
+        </div>
+        
+        <div class="cart-summary">
+            <h3>Resumen del Pedido</h3>
+            <p>Subtotal: $<span id="subtotal">0.00</span></p>
+            <p>Impuestos (15%): $<span id="tax-amount">0.00</span></p>
+            <h2 class="total-text">Total a Pagar: $<span id="total">0.00</span></h2>
+            
+            <button id="finalizar-compra-btn" class="checkout-button">
+                Finalizar compra 
+            </button>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <section class="contact-info">
+                <h3>Datos de Contacto</h3>
+                <p>Email: contacto@petslove.com</p>
+                <p>Teléfono: 123-4567</p>
+                <p>Dirección: Calle Falsa 123, Ciudad Mascotera</p>
+            </section>
+            <section class="social-media">
+                <h3>Redes Sociales</h3>
+                <a href="https://www.facebook.com/?locale=es_LA">Facebook</a> |
+                <a href="https://www.instagram.com/">Instagram</a> |
+                <a href="https://x.com/?lang=es">X (Twitter)</a>
+            </section>
+            <section class="copyright">
+                <p>&copy; 2024 Pets Love. Todos los derechos reservados.</p>
+            </section>
+        </div>
+    </footer>
+
+    <script src="script.js"></script> 
+
+</body>
+</html>
